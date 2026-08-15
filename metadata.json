@@ -1,0 +1,6 @@
+{
+  "name": "Sunrock Solar Banner",
+  "description": "Clean, sleek Paris travel experience hero banner with solid black background, pure white DM Sans typography, and glassmorphic experience cards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
